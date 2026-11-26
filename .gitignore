@@ -1,0 +1,43 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Secrets and credentials: never commit these, even by accident
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+id_rsa*
+id_ed25519*
+*.ppk
+.npmrc
+.pypirc
+.netrc
+credentials*.json
+service-account*.json
+*secret*
+*.secrets
+secrets/
+.aws/
+.azure/
+.gcloud/
+.ssh/
+
+# Local caches and scratch output
+__pycache__/
+*.py[cod]
+.cache/
+tmp/
+*.tmp
+*.bak
+*.swp
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
